@@ -1,7 +1,8 @@
 <div align="center">
 
-# Shoxjahon Bekchanov
-**Developer in progress · Web experiences & Telegram apps**
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0d1117,50:450a0a,100:991b1b&amp;height=200&amp;section=header&amp;text=Shoxjahon%20Bekchanov&amp;fontSize=40&amp;fontColor=f0f6fc&amp;animation=fadeIn&amp;fontAlignY=38&amp;desc=Web%20experiences%20%26%20Telegram%20apps&amp;descAlignY=57&amp;descSize=16" alt="Shoxjahon Bekchanov — web experiences and Telegram apps" />
+
+<a href="https://github.com/xushgap"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=21&amp;pause=1200&amp;color=EF4444&amp;center=true&amp;vCenter=true&amp;width=500&amp;lines=Developer+in+progress;Web+%26+Telegram+apps;Learning+Python+%26+JavaScript;Building+practical+products" alt="Developer in progress" /></a>
 
 Based in Khiva, Uzbekistan · Building practical products, one project at a time.
 
@@ -32,15 +33,9 @@ I'm learning **front-end development** and working toward becoming a **full-stac
 
 ### Tools & technologies
 
-![HTML5](https://img.shields.io/badge/HTML5-18181B?style=flat-square&logo=html5)
-![CSS3](https://img.shields.io/badge/CSS3-18181B?style=flat-square&logo=css)
-![JavaScript](https://img.shields.io/badge/JavaScript-18181B?style=flat-square&logo=javascript)
-![Python](https://img.shields.io/badge/Python-18181B?style=flat-square&logo=python)
-![TypeScript](https://img.shields.io/badge/TypeScript-18181B?style=flat-square&logo=typescript)
-![React](https://img.shields.io/badge/React-18181B?style=flat-square&logo=react)
-![Next.js](https://img.shields.io/badge/Next.js-18181B?style=flat-square&logo=nextdotjs)
-![Supabase](https://img.shields.io/badge/Supabase-18181B?style=flat-square&logo=supabase)
-![Vercel](https://img.shields.io/badge/Vercel-18181B?style=flat-square&logo=vercel)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,python,react,nextjs,tailwind,supabase,vercel,git,github,vscode&amp;theme=dark&amp;perline=7" alt="HTML, CSS, JavaScript, TypeScript, Python, React, Next.js, Tailwind CSS, Supabase, Vercel, Git, GitHub, VS Code" />
+</p>
 
 <sub>Some technologies above are used in projects; others are part of my ongoing learning.</sub>
 
@@ -50,10 +45,22 @@ I'm learning **front-end development** and working toward becoming a **full-stac
 
 ![GitHub stats](https://github-readme-stats.vercel.app/api?username=xushgap&show_icons=true&hide_border=true&bg_color=0d1117&title_color=b91c1c&text_color=c9d1d9&icon_color=ef4444)
 
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=xushgap&layout=compact&hide_border=true&bg_color=0d1117&title_color=b91c1c&text_color=c9d1d9)
+
 ![GitHub streak](https://streak-stats.demolab.com?user=xushgap&theme=dark&hide_border=true&background=0D1117&ring=B91C1C&fire=EF4444&currStreakLabel=EF4444)
 
 </div>
 
+### Contribution snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xushgap/xushgap/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/xushgap/xushgap/output/github-contribution-grid-snake.svg" />
+  <img width="100%" alt="Animated snake eating my GitHub contribution squares" src="https://raw.githubusercontent.com/xushgap/xushgap/output/github-contribution-grid-snake.svg" />
+</picture>
+
 ---
 
 <div align="center"><sub>Build thoughtfully. Learn continuously.</sub></div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0d1117,50:450a0a,100:991b1b&amp;height=100&amp;section=footer" alt="" />
