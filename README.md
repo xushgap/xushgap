@@ -6,7 +6,7 @@
 
 Based in Khiva, Uzbekistan · Building practical products, one project at a time.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-18181B?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-gilt-one-05pjqiavey.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-18181B?style=for-the-badge&logo=vercel&logoColor=white)](https://shoxjahonos.vercel.app/)
 [![Telegram](https://img.shields.io/badge/Telegram-7F1D1D?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/shbvv1)
 [![Email](https://img.shields.io/badge/Email-18181B?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bekchanovv1@gmail.com)
 
