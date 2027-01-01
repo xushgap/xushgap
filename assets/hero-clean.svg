@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" fill="none" role="img" aria-label="Shoxjahon Bekchanov — Full-Stack Developer">
+  <defs>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#E2E8F0" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glowLeft" cx="22%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#DBEAFE" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#F8FAFC" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowRight" cx="80%" cy="45%" r="45%">
+      <stop offset="0%" stop-color="#BFDBFE" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#F8FAFC" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="blueTitle" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0055FF"/>
+      <stop offset="100%" stop-color="#0038D6"/>
+    </linearGradient>
+    <clipPath id="frameClip">
+      <rect x="2" y="2" width="1196" height="356" rx="22"/>
+    </clipPath>
+    <style>
+      @keyframes floatSlow {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-6px); }
+      }
+      @keyframes floatAlt {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(6px); }
+      }
+      @keyframes pulseDot {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.45; }
+      }
+      .f1 { animation: floatSlow 5.5s ease-in-out infinite; }
+      .f2 { animation: floatAlt 6.5s ease-in-out infinite; }
+      .dot { animation: pulseDot 2.4s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#frameClip)">
+    <!-- Base crisp light canvas -->
+    <rect width="1200" height="360" fill="#F8FAFC"/>
+    <rect width="1200" height="360" fill="url(#grid)"/>
+    <rect width="1200" height="360" fill="url(#glowLeft)"/>
+    <rect width="1200" height="360" fill="url(#glowRight)"/>
+
+    <!-- Subtle floating code glyphs inspired by crisp editorial-tech aesthetic -->
+    <g class="f1" opacity="0.24" fill="#2563EB" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="800">
+      <text x="58" y="102" font-size="42" transform="rotate(-10 58 102)">{ }</text>
+      <text x="1055" y="96" font-size="34" transform="rotate(8 1055 96)">&lt;/&gt;</text>
+    </g>
+    <g class="f2" opacity="0.2" fill="#3B82F6" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="800">
+      <text x="92" y="316" font-size="32" transform="rotate(7 92 316)">&lt;/&gt;</text>
+      <text x="1038" y="312" font-size="44" transform="rotate(-9 1038 312)">{ }</text>
+    </g>
+
+    <!-- Clean geometric wireframe UI schematic on right side -->
+    <g transform="translate(770, 74)" opacity="0.92">
+      <!-- Outer blueprint container -->
+      <rect x="0" y="0" width="330" height="212" rx="18" fill="#FFFFFF" fill-opacity="0.78" stroke="#BFDBFE" stroke-width="1.5"/>
+      <!-- Top bar dots -->
+      <circle cx="24" cy="22" r="4.5" fill="#93C5FD"/>
+      <circle cx="40" cy="22" r="4.5" fill="#BFDBFE"/>
+      <circle cx="56" cy="22" r="4.5" fill="#DBEAFE"/>
+      <rect x="234" y="16" width="72" height="12" rx="6" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1"/>
+      <line x1="16" y1="42" x2="314" y2="42" stroke="#E2E8F0" stroke-width="1"/>
+
+      <!-- Flex wireframe cards with spacing arrows -->
+      <rect x="22" y="64" width="84" height="106" rx="12" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.5"/>
+      <rect x="34" y="80" width="42" height="8" rx="4" fill="#2563EB" fill-opacity="0.75"/>
+      <rect x="34" y="96" width="60" height="6" rx="3" fill="#93C5FD"/>
+      <rect x="34" y="108" width="48" height="6" rx="3" fill="#BFDBFE"/>
+      <rect x="34" y="138" width="58" height="18" rx="9" fill="#0F294A"/>
+
+      <rect x="123" y="64" width="84" height="106" rx="12" fill="#FFFFFF" stroke="#60A5FA" stroke-width="1.8"/>
+      <rect x="135" y="80" width="46" height="8" rx="4" fill="#0047FF"/>
+      <rect x="135" y="96" width="60" height="6" rx="3" fill="#93C5FD"/>
+      <rect x="135" y="108" width="52" height="6" rx="3" fill="#BFDBFE"/>
+      <rect x="135" y="138" width="58" height="18" rx="9" fill="#0047FF"/>
+
+      <rect x="224" y="64" width="84" height="106" rx="12" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.5"/>
+      <rect x="236" y="80" width="38" height="8" rx="4" fill="#2563EB" fill-opacity="0.75"/>
+      <rect x="236" y="96" width="60" height="6" rx="3" fill="#93C5FD"/>
+      <rect x="236" y="108" width="44" height="6" rx="3" fill="#BFDBFE"/>
+      <rect x="236" y="138" width="58" height="18" rx="9" fill="#0F294A"/>
+
+      <!-- Layout axis guide arrows -->
+      <line x1="22" y1="188" x2="308" y2="188" stroke="#3B82F6" stroke-width="1.2" stroke-dasharray="4 4"/>
+      <circle cx="22" cy="188" r="3" fill="#0047FF"/>
+      <circle cx="165" cy="188" r="3" fill="#0047FF"/>
+      <circle cx="308" cy="188" r="3" fill="#0047FF"/>
+    </g>
+
+    <!-- Left main typography block -->
+    <g transform="translate(86, 66)">
+      <!-- Live status eyebrow -->
+      <g>
+        <rect x="0" y="0" width="212" height="30" rx="15" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1.2"/>
+        <circle class="dot" cx="18" cy="15" r="4.5" fill="#0047FF"/>
+        <text x="32" y="19.5" fill="#0F294A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" letter-spacing="0.4">KHIVA, UZBEKISTAN</text>
+      </g>
+
+      <!-- Bold electric royal blue display headline -->
+      <text x="0" y="108" fill="url(#blueTitle)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="68" font-weight="900" letter-spacing="-2.4">SHOXJAHON</text>
+      <text x="0" y="168" fill="#0F294A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="52" font-weight="800" letter-spacing="-1.6">BEKCHANOV</text>
+
+      <!-- Deep navy pill badge (matching 3-DARS badge style) -->
+      <g transform="translate(0, 192)">
+        <rect x="0" y="0" width="248" height="38" rx="19" fill="#0F294A"/>
+        <text x="124" y="24" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="1.4">FULL-STACK DEVELOPER</text>
+
+        <text x="268" y="24" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="15" font-weight="500">Web Apps · Telegram · AI</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Crisp outer border -->
+  <rect x="1" y="1" width="1198" height="358" rx="22" stroke="#DBEAFE" stroke-width="2" fill="none"/>
+</svg>
